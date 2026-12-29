@@ -6,8 +6,6 @@
 
 </br>
 
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=VitorMendesGallo&show_icons=true&theme=tokyonight&rank_icon=github&hide=stars)](https://github.com/anuraghazra/github-readme-stats)
-
 
 
 <div style="display: inline_block"><br>
